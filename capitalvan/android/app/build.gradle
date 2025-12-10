@@ -1,0 +1,35 @@
+plugins {
+    id "com.android.application"
+    id "kotlin-android"
+    // The Flutter Gradle Plugin must be applied after the Android and Kotlin plugins.
+    id "dev.flutter.flutter-gradle-plugin"
+    id "com.google.gms.google-services"
+}
+
+android {
+    namespace "com.greyback.capitalvan"
+    compileSdkVersion 36
+
+    defaultConfig {
+        applicationId "com.greyback.capitalvan"
+        minSdkVersion flutter.minSdkVersion // Flutter defaults to 21 now, though you can keep it lower if needed
+        targetSdkVersion 36
+        versionCode 1
+        versionName "1.0.0"
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_11
+        targetCompatibility JavaVersion.VERSION_11
+    }
+
+    kotlinOptions {
+        jvmTarget = '11'
+    }
+
+    // ... Keep the rest of your android configuration (buildTypes, kotlinOptions, etc.) ...
+}
+
+flutter {
+    source '../..'
+}

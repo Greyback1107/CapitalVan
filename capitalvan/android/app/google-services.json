@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "344560271842",
+    "project_id": "transporte-app-40c74",
+    "storage_bucket": "transporte-app-40c74.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344560271842:android:564a01404718fab62f79bb",
+        "android_client_info": {
+          "package_name": "com.capitalvan.transporte"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg8oPv1OYtDhFeNPZOc4opRUAcZY5iNcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:344560271842:android:3a13c65d3d1cc8252f79bb",
+        "android_client_info": {
+          "package_name": "com.greyback.capitalvan"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDg8oPv1OYtDhFeNPZOc4opRUAcZY5iNcM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

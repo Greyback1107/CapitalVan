@@ -1,0 +1,7 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <application
+        android:label="CapitalVan Central"
+        android:icon="@mipmap/ic_launcher">
+        <!-- Puedes sobrescribir configuraciones específicas aquí -->
+    </application>
+</manifest>
